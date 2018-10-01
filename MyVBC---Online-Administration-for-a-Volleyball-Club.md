@@ -8,7 +8,7 @@ Willkommen auf der Wiki Page von MyVBC
 
 ## Teamverwaltung
 
-* [[Spieler zu Team hinzufügen|add-player-to-game]]
+* [[Spieler zu Team hinzufügen|add-player-to-team]]
 
 ## Lizenzbestellung
 
